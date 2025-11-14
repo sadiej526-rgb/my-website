@@ -1,0 +1,102 @@
+body {
+    background-image: url(water.jpeg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    cursor: url(dolphin.png), auto;
+}
+
+header {
+    text-align: center;
+    background-color: #ffffff;
+    padding: 0 0 10px 0;
+}
+
+.logo {
+    width: 60px;
+    padding: 0;
+    margin: 0;
+    justify-content: right;
+}
+
+a {
+    padding: 0 15px;
+    transition: background-coler 5s ease, color 5s ease;
+}
+
+a :hover {
+    padding: 10px;
+    background-color: rgba(0, 255, 213, 0.315);
+    border-radius: 10px;
+    cursor: url(my-water.png), auto;
+}
+
+main {
+    justify-items: center;
+    align-items: center;
+    text-align: center;
+}
+
+p {
+    color: #ffffff;
+    font-family: Papyrus;
+    font-size: 20px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.fill {
+    margin: 100px;
+    width: 300px;
+    color: #000;
+    background-color: rgba(0, 255, 213, 0.315);
+    text-align: center;
+}
+
+label {
+    margin: 10px;
+}
+
+.layout {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50vh; /* Add this line */
+}
+
+table {
+    width: 80%;
+    background-color: rgba(0, 255, 213, 0.315);
+    border-collapse: collapse;
+}
+
+.drop_down {
+    text-align: left;
+
+}
+
+td, th {
+  border: 1px solid #000000;
+  text-align: left;
+  padding: 8px;
+  color: #ffffff;
+}
+
+img {
+    width: 400px;
+    padding: 40px;
+}
+
+.layout {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    flex-wrap: wrap-reverse;
+    padding: 20px;
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+}
